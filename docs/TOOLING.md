@@ -1,6 +1,6 @@
 # Development tooling
 
-Use Bun 1.4.4, pinned in `.bun-version` and `package.json`, with the committed
+Use Bun 1.5.0, pinned in `.bun-version` and `package.json`, with the committed
 `bun.lock`. Run `bun install --frozen-lockfile`; CI uses the same pin and frozen
 install. Node 26.13+ remains available for third-party CLI programs (CI uses 26.13.0),
 including Storybook. The CSS and optional browser behaviors require no runtime
@@ -50,7 +50,7 @@ Re-measure on the same machine and source revision before generalizing the resul
 
 ## Native checks and formatting
 
-Bun 1.4.4 is the current stable pin. `bun lint` is a project script combining
+Bun 1.5.0 is the current stable pin. `bun lint` is a project script combining
 module-boundary validation with native `bun fmt --check`; Bun has no built-in
 general-purpose lint command. `bun check` invokes the project check script,
 including declaration verification and native type checks for the behavior and
