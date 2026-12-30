@@ -104,7 +104,7 @@
   "devDependencies": {
     "@babel/parser": "8.1.9",
     "@base-ui/react": "1.10.0",
-    "@fontsource-variable/fredoka": "^5.3.1",
+    "@fontsource-variable/fredoka": "^6.0.0",
     "@fontsource-variable/nunito": "^5.3.1",
     "@phosphor-icons/core": "^2.1.1",
     "@storybook/addon-docs": "11.0.7",
